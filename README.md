@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there 👋 I'm Abdul Mannan
 
-<!--
-**mannan20-office/mannan20-office** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Agentic AI Engineer | n8n Learner
 
-Here are some ideas to get you started:
+I'm currently learning and building my skills in **Agentic AI, AI Automation, and Workflow Development**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My goal is to build practical AI-powered solutions that help automate tasks and solve real-world problems.
+
+### 🚀 What I'm Learning
+- Agentic AI and AI Agents
+- n8n Workflow Automation
+- Large Language Models (LLMs)
+- AI Agent Tools, Memory, and Chat Models
+- Building AI-powered workflows
+
+### 🛠️ Tools & Technologies
+- n8n
+- Google Gemini
+- Docker
+- GitHub
+
+### 📌 Current Focus
+Building practical AI agent workflows and improving my skills through hands-on projects.
+
+### 🎯 My Goal
+To become a skilled Agentic AI Engineer and build useful AI automation solutions.
+
+---
+
+*Learning every day. Building step by step. 🚀*
